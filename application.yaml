@@ -8,6 +8,15 @@ spec:
 
   source:
     repoURL: https://gitlab.com/nanuchi/argocd-app-config.git
+    path: .
+    helm:
+      valueFiles: []
+    plugin:
+      name: ""
+    directory:
+      recurse: true
+    tlsClientConfig:
+      insecure: true
     targetRevision: HEAD
     path: dev
   destination: 
